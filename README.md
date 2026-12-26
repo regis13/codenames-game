@@ -30,7 +30,7 @@ Result image will be tagged as `codenames-game:latest`.
  - Install [Docker](https://www.docker.com/)
  - `$ git clone https://github.com/koldoon/codenames-game.git` - clone this repo
  - `$ cd codenames-game`
- - `$ docker build . -f dockerfile.staged -t codenames-game`
+ - `$ docker build . -f dockerfile.staged --build-arg VERSION=$(git rev-parse --short HEAD) -t codenames-game`
  
 ## ENV Options
  - Default http port (8095) can be changed via `CODENAMES_HTTP_PORT`
